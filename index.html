@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171b18">
+  <meta name="description" content="The Human Operating System: an interactive museum of evolutionary psychology and modern behaviour.">
+  <title>The Human Operating System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="The Human Operating System home">
+      <span class="brand-mark">H<span>OS</span></span><span class="brand-name">THE HUMAN<br><b>OPERATING SYSTEM</b></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#explore">Explore</a><a href="#timeline">Timeline</a><a href="#modern-brain">Modern brain</a><a href="#hierarchy">Hierarchy</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-button" id="search-open" aria-label="Search"><span>⌕</span></button>
+      <button class="login-button" id="auth-open">Sign in <span>↗</span></button>
+      <button class="menu-button" id="menu-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> FIELD NOTES FROM THE HUMAN SPECIES <span class="eyebrow-line"></span> VOL. 001</div>
+        <h1>Why do we<br>behave <em>the way</em><br>we do<span class="period">?</span></h1>
+        <p class="hero-intro">Your mind is running ancient software in a radically new world. Explore the evolutionary forces shaping what you want, what you fear, who you love, and how you live.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#explore">Explore the system <span>↗</span></a><a class="text-link" href="#timeline">Trace our origins <span>→</span></a></div>
+        <div class="hero-foot"><span>01 / HUMAN NATURE</span><span>EST. 300,000 YEARS AGO*</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a prehistoric human silhouette transitioning into a modern city">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="sun-disc"></div><div class="art-label label-top">THE SAME SPECIES<br><b>NEW ENVIRONMENT</b></div>
+        <div class="cave-figure"><div class="figure-head"></div><div class="figure-body"></div><div class="figure-arm"></div></div>
+        <div class="city-silhouette"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="art-bottom"><span>PAST</span><span class="art-dash"></span><span>PRESENT</span></div>
+        <div class="art-stamp">HOMO<br>SAPIENS<br><b>↗</b></div>
+      </div>
+    </section>
+
+    <section class="insight-strip">
+      <div class="insight-kicker"><span class="tiny-star">✳</span> TODAY'S FIELD NOTE</div>
+      <p id="daily-insight">Your brain is highly responsive to social feedback because belonging and reputation mattered to survival in small groups.</p>
+      <span class="insight-index" id="insight-index">01 / 07</span>
+    </section>
+
+    <section class="section explore-section" id="explore">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 — THE BEHAVIOUR ATLAS</div><h2>Meet your <em>operating system.</em></h2></div>
+        <p>Ten familiar behaviours. Deep evolutionary roots. Select a field to uncover the possible function beneath the feeling.</p>
+      </div>
+      <div class="category-grid" id="category-grid"></div>
+    </section>
+
+    <section class="section split-section" id="ancient-modern">
+      <div class="split-copy">
+        <div class="eyebrow">02 — SAME INSTINCT, NEW STAGE</div>
+        <h2>Ancient wiring.<br><em>Modern problems.</em></h2>
+        <p>Evolution shapes tendencies, not destiny. The same response that once helped solve a recurring survival problem can be mismatched to today's environment.</p>
+        <div class="compare-controls" role="tablist" aria-label="Choose a behaviour comparison">
+          <button class="compare-tab active" data-compare="status">Status</button><button class="compare-tab" data-compare="fear">Fear</button><button class="compare-tab" data-compare="food">Food</button><button class="compare-tab" data-compare="belonging">Belonging</button>
+        </div>
+        <div class="compare-text"><div class="compare-side"><span>THEN / ANCESTRAL CONTEXT</span><p id="then-copy">Reputation could influence trust, alliances, access to resources, and support.</p></div><div class="compare-arrow">↘</div><div class="compare-side"><span>NOW / MODERN CONTEXT</span><p id="now-copy">Follower counts, job titles, and public metrics can become proxies for social standing.</p></div></div>
+      </div>
+      <div class="compare-art"><div class="compare-art-top"><span>ENVIRONMENTAL SHIFT</span><span>~ 10,000+ YEARS</span></div><div class="then-figure"><div class="campfire"></div><div class="tribe-dot d1"></div><div class="tribe-dot d2"></div><div class="tribe-dot d3"></div><span>SMALL GROUP</span></div><div class="transition-arrow">→</div><div class="now-figure"><div class="phone-shape"><span>♡</span><i>▮ ▮ ▮</i></div><div class="building-shape"></div><span>NETWORKED WORLD</span></div><div class="compare-art-caption">THE ENVIRONMENT CHANGED FASTER THAN OUR BIOLOGY.</div></div>
+    </section>
+
+    <section class="section timeline-section" id="timeline">
+      <div class="section-heading"><div><div class="eyebrow">03 — DEEP TIME</div><h2>A brief history of <em>being human.</em></h2></div><p>Our story is branching, overlapping, and still unfolding. This simplified timeline highlights major transitions, not a ladder of progress.</p></div>
+      <div class="timeline-track" id="timeline-track"></div>
+      <div class="timeline-detail" id="timeline-detail"><span class="detail-date">~ 7 MILLION YEARS AGO</span><h3>Our line begins to branch</h3><p>The human lineage diverges from the lineage leading to chimpanzees and bonobos. Evolution is a branching tree, not a straight march toward us.</p></div>
+    </section>
+
+    <section class="section brain-section" id="modern-brain">
+      <div class="brain-visual"><div class="brain-ring ring-a"></div><div class="brain-ring ring-b"></div><div class="brain-core">HUMAN<br><b>OS</b></div><span class="brain-tag tag-a">REWARD</span><span class="brain-tag tag-b">THREAT</span><span class="brain-tag tag-c">BELONGING</span><span class="brain-tag tag-d">ATTENTION</span></div>
+      <div class="brain-copy"><div class="eyebrow">04 — THE MODERN BRAIN</div><h2>Built for the wild.<br><em>Living in the scroll.</em></h2><p>Digital environments can intensify old motivational systems: novelty seeking, social monitoring, reward learning, and threat detection. The brain isn't broken; the context is unusual.</p><div class="brain-list"><div><span>01</span><b>Smartphones</b><small>Portable novelty and constant cues for attention.</small></div><div><span>02</span><b>Social media</b><small>Social feedback at scale, often stripped of context.</small></div><div><span>03</span><b>AI & automation</b><small>New tools challenge identity, agency, and status.</small></div></div></div>
+    </section>
+
+    <section class="section hierarchy-section" id="hierarchy">
+      <div class="section-heading"><div><div class="eyebrow">05 — POWER & COOPERATION</div><h2>Who leads, who follows, <em>and why?</em></h2></div><p>Human groups use many routes to influence: expertise, generosity, coalition-building, force, and formal authority.</p></div>
+      <div class="hierarchy-grid">
+        <article class="hierarchy-card ancient"><span class="card-index">A / ANCESTRAL GROUPS</span><div class="tribal-illustration"><div class="tribe-fire"></div><div class="tribal-person p1"></div><div class="tribal-person p2"></div><div class="tribal-person p3"></div><div class="tribal-person p4"></div></div><h3>Influence was negotiated.</h3><p>In many small-scale societies, leadership could be situational. Knowledge, skill, trust, kinship, and coalition support all mattered.</p></article>
+        <article class="hierarchy-card modern"><span class="card-index">B / MODERN INSTITUTIONS</span><div class="office-illustration"><div class="office-window"></div><div class="office-person"></div><div class="office-desk"></div><div class="office-chart">↗</div></div><h3>Authority is institutionalized.</h3><p>Organizations formalize roles through titles, rules, credentials, ownership, and systems of accountability.</p></article>
+      </div>
+      <div class="note-box"><span>✳</span><p><b>Important nuance:</b> there was no single prehistoric social system. Human societies have varied widely, and cooperation is as central to our history as competition.</p></div>
+    </section>
+
+    <section class="section articles-section" id="articles">
+      <div class="section-heading"><div><div class="eyebrow">06 — THE READING ROOM</div><h2>Questions worth <em>getting lost in.</em></h2></div><a class="text-link" href="#explore">Browse all topics ↗</a></div>
+      <div class="article-grid" id="article-grid"></div>
+    </section>
+
+    <section class="closing-cta"><div class="eyebrow">THE SPECIES, UNDERSTOOD A LITTLE BETTER</div><h2>Know the instinct.<br><em>Choose the response.</em></h2><p>Evolution explains some of the pressures that shaped us. It does not write the script for what we do next.</p><a href="#explore" class="button button-light">Continue exploring <span>↗</span></a></section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">H<span>OS</span></span><span class="brand-name">THE HUMAN<br><b>OPERATING SYSTEM</b></span></a><p>Curiosity about human nature, grounded in evidence.</p><span>© 2025 HOS · EDUCATION, NOT DIAGNOSIS</span></footer>
+
+  <div class="modal-backdrop" id="search-modal" aria-hidden="true"><div class="modal search-modal"><button class="modal-close" data-close="search-modal">×</button><div class="eyebrow">SEARCH THE HUMAN SYSTEM</div><h2>What are you curious about?</h2><input id="search-input" type="search" placeholder="Try “jealousy”, “social media”, “status”…" autocomplete="off"><div id="search-results" class="search-results"></div></div></div>
+  <div class="modal-backdrop" id="auth-modal" aria-hidden="true"><div class="modal auth-modal"><button class="modal-close" data-close="auth-modal">×</button><div class="eyebrow">YOUR PERSONAL FIELD JOURNAL</div><h2 id="auth-title">Welcome back.</h2><p class="modal-subtitle">Save articles and keep track of what you've explored on this device.</p><div class="auth-tabs"><button class="active" data-auth-tab="login">Sign in</button><button data-auth-tab="signup">Create account</button></div><form id="auth-form"><label>Username<input id="username" required minlength="3" maxlength="24" autocomplete="username" placeholder="e.g. curioushuman"></label><label>Password<input id="password" required minlength="8" type="password" autocomplete="current-password" placeholder="At least 8 characters"></label><p class="auth-error" id="auth-error"></p><button class="button button-primary" type="submit" id="auth-submit">Sign in ↗</button></form><p class="security-note">Demo mode: accounts are stored in this browser only. Do not use a real or reused password. Production authentication requires a secure backend.</p></div></div>
+  <div class="modal-backdrop" id="article-modal" aria-hidden="true"><article class="modal article-modal"><button class="modal-close" data-close="article-modal">×</button><div id="article-content"></div></article></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
